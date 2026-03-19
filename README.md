@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nirav Nemali — Portfolio
 
-## Getting Started
+**CS @ University of Washington (Class of 2029) · AI/ML Focus · 3.92 GPA**
 
-First, run the development server:
+Live site: [nirav-nemali-portfolio.vercel.app](https://nirav-nemali-portfolio.vercel.app/)
+
+---
+
+## About
+
+Personal portfolio site built to showcase projects, skills, and research interests. I'm a first-year CS student at UW Seattle focused on machine learning and AI research, with hands-on experience in Python, PyTorch, and full-stack web development.
+
+**Contact:** [niravn6@uw.edu](mailto:niravn6@uw.edu) · [LinkedIn](https://www.linkedin.com/in/nirav-nemali/) · [GitHub](https://github.com/niravnemali)
+
+---
+
+## Featured Project
+
+**[MNIST Number Classification](https://mnist-number-classification.vercel.app/)** — CNN trained on MNIST with an interactive web interface for real-time handwritten digit prediction. Built with PyTorch + Next.js, deployed on Vercel.
+
+---
+
+## Tech Stack
+
+| Layer | Technologies |
+|---|---|
+| Languages | Python, TypeScript, Java, JavaScript, SQL, HTML/CSS |
+| Frameworks | React, Next.js, PyTorch, FastAPI, Tailwind CSS |
+| Tools | Git, Docker, Linux, Jupyter, Vercel |
+
+---
+
+## Running Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open [http://localhost:3000](http://localhost:3000).
