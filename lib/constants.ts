@@ -8,6 +8,15 @@ export const NAV_LINKS = [
 export const PROJECTS = [
   {
     id: 1,
+    title: "YouTube Sentiment Analyzer",
+    description:
+      "A sentiment analysis tool that fetches comments from any YouTube video and classifies them as positive, negative, or neutral using a fine-tuned Twitter-RoBERTa model. Results stream to the page in real time as each comment is classified.",
+    tags: ["Python", "FastAPI", "PyTorch", "Transformers", "Next.js", "Railway", "Vercel"],
+    github: "https://github.com/niravnemali/sentimentAnalysis",
+    demo: "https://nirav-nemali-youtube-sentiment-analysis.vercel.app/",
+  },
+  {
+    id: 2,
     title: "MNIST Number Classification",
     description:
       "A convolutional neural network trained on the MNIST dataset to classify handwritten digits. Features an interactive web interface where you can draw a digit and get a real-time prediction from the model.",
